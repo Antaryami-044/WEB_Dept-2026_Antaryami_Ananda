@@ -1,15 +1,15 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // --- DOM Element References ---
   const darkToggle = document.getElementById('darkToggle');
   const navToggle = document.getElementById('navToggle');
   const navContent = document.getElementById('navContent');
-  const searchInput = document.getElementById('q');
+  // Find both search inputs
+  const searchInputs = document.querySelectorAll('#q-desktop, #q-mobile');
   const eventList = document.getElementById('eventList');
   const stats = document.getElementById('stats');
 
   let allEvents = [];
 
-
+  // --- Theme Management (Dark/Light Mode) ---
   const applyTheme = (theme) => {
     if (theme === 'dark') {
       document.documentElement.setAttribute('data-theme', 'dark');
@@ -27,21 +27,17 @@ document.addEventListener('DOMContentLoaded', () => {
     applyTheme(newTheme);
   };
 
-  // Initialize theme on page load
   const savedTheme = localStorage.getItem('theme');
   const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
-
 
   const toggleNav = () => {
     const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
     navToggle.setAttribute('aria-expanded', !isExpanded);
     navContent.classList.toggle('is-open');
   };
-
-  // --- Event Handling ---
+  // --- Event Fetching and Rendering ---
   const renderEvents = (events) => {
-
     eventList.innerHTML = '';
 
     if (events.length === 0) {
@@ -56,7 +52,6 @@ document.addEventListener('DOMContentLoaded', () => {
       li.className = 'event-card';
       li.setAttribute('aria-expanded', 'false');
 
-      // Format date for better readability
       const eventDate = new Date(event.date + 'T00:00:00');
       const formattedDate = eventDate.toLocaleDateString('en-US', {
         month: 'short',
@@ -81,8 +76,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
-  const filterEvents = () => {
-    const query = searchInput.value.toLowerCase().trim();
+  const filterEvents = (e) => {
+    const query = e.target.value.toLowerCase().trim();
     const filtered = allEvents.filter(event =>
       event.title.toLowerCase().includes(query) ||
       event.club.toLowerCase().includes(query)
@@ -90,7 +85,6 @@ document.addEventListener('DOMContentLoaded', () => {
     renderEvents(filtered);
   };
 
-  // Fetch events from JSON file
   const fetchEvents = async () => {
     try {
       const response = await fetch('events.json');
@@ -105,7 +99,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-
   const handleCardClick = (e) => {
     const cardHeader = e.target.closest('.card-header');
     if (!cardHeader) return;
@@ -118,15 +111,16 @@ document.addEventListener('DOMContentLoaded', () => {
       openCard.setAttribute('aria-expanded', 'false');
     }
 
-    // Toggle the clicked card
     card.setAttribute('aria-expanded', !isExpanded);
   };
 
   // --- Event Listeners ---
   darkToggle.addEventListener('click', toggleTheme);
   navToggle.addEventListener('click', toggleNav);
-  searchInput.addEventListener('input', filterEvents);
+  // Add the event listener to both search inputs
+  searchInputs.forEach(input => input.addEventListener('input', filterEvents));
   eventList.addEventListener('click', handleCardClick);
 
+  // --- Initial Load ---
   fetchEvents();
 });

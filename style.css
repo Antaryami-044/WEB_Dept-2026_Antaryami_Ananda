@@ -1,3 +1,4 @@
+/* -- VARIABLES      -- */
 :root {
   --bg-primary: #ffffff;
   --bg-secondary: #f1f5f9;
@@ -27,6 +28,7 @@
 }
 
 
+/* -- GLOBAL STYLES  -- */
 *,
 *::before,
 *::after {
@@ -66,7 +68,7 @@ body {
 }
 
 
-
+/* -- HEADER        -- */
 .site-header {
   position: sticky;
   top: 0;
@@ -93,14 +95,12 @@ body {
 
 .nav-toggle {
   display: none;
-  /* Hidden on desktop */
   background: none;
   border: none;
   padding: 0.5rem;
   cursor: pointer;
   z-index: 11;
   margin-left: auto;
-  /* Pushes hamburger to the right on mobile */
 }
 
 .hamburger-icon,
@@ -156,17 +156,14 @@ body {
   color: var(--text-secondary);
   font-weight: 500;
   padding: 0.5rem 1rem;
-  /* Added padding to create a "box" */
   border-radius: var(--border-radius);
   transition: color var(--transition-speed) ease, background-color var(--transition-speed) ease;
 }
 
-/* --- THIS IS THE CHANGED HOVER EFFECT --- */
 .nav-list a:hover,
 .nav-list a:focus-visible {
   color: var(--accent-primary);
   background-color: var(--accent-secondary);
-  /* Show background box instead of underline */
 }
 
 .header-controls {
@@ -174,28 +171,36 @@ body {
   align-items: center;
   gap: 1rem;
   margin-left: auto;
-  /* Pushes controls to the far right */
 }
 
-
-#q {
+/* SEARCH BAR STYLES */
+.search-container input {
   font-size: 1rem;
   padding: 0.6rem 1rem;
-  /* Increased padding */
   border: 1px solid var(--border-color);
   border-radius: var(--border-radius);
   background-color: var(--bg-secondary);
   color: var(--text-primary);
-  min-width: 240px;
-  /* Increased width */
   transition: border-color var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+  width: 100%;
 }
 
-#q:focus-visible {
+.search-container input:focus-visible {
   outline: none;
   border-color: var(--accent-primary);
   box-shadow: 0 0 0 3px var(--accent-secondary);
 }
+
+.desktop-search {
+  min-width: 240px;
+}
+
+.mobile-search {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 1.5rem;
+}
+
 
 .dark-toggle {
   background: none;
@@ -212,7 +217,7 @@ body {
   outline-offset: 2px;
 }
 
-
+/* -- MAIN CONTENT   -- */
 .container {
   padding-block: 2rem 4rem;
 }
@@ -237,7 +242,6 @@ section {
 
 .stats {
   margin: 0;
-  color: var(--text-secondary);
   background-color: var(--accent-secondary);
   color: var(--accent-primary);
   padding: 0.25rem 0.75rem;
@@ -245,6 +249,18 @@ section {
   font-weight: 500;
 }
 
+/* HIDE/SHOW LOGIC FOR SEARCH BARS */
+.desktop-search {
+  display: none;
+}
+
+.mobile-search {
+  display: block;
+}
+
+
+
+/* -- EVENT CARDS    -- */
 .card-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -328,6 +344,7 @@ section {
 }
 
 
+/* -- FOOTER         -- */
 .site-footer {
   text-align: center;
   padding: 1.5rem;
@@ -335,6 +352,7 @@ section {
   color: var(--text-secondary);
 }
 
+/* -- ACCESSIBILITY  -- */
 .skip-link {
   position: absolute;
   top: -100%;
@@ -352,6 +370,8 @@ section {
   top: 0.5rem;
 }
 
+
+/* -- MEDIA QUERIES  -- */
 @media (max-width: 800px) {
   .header-content {
     justify-content: space-between;
@@ -389,11 +409,22 @@ section {
 
   .header-controls {
     margin-left: 0;
-    flex-direction: column;
     width: 100%;
+    justify-content: center;
   }
 
-  #q {
-    width: 100%;
+  .header-controls .desktop-search {
+    display: none;
+  }
+}
+
+@media (min-width: 801px) {
+
+  .desktop-search {
+    display: block;
+  }
+
+  .mobile-search {
+    display: none;
   }
 }

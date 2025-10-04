@@ -1,6 +1,5 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -8,7 +7,6 @@
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-
 <body>
   <a href="#mainContent" class="skip-link">Skip to main content</a>
 
@@ -16,8 +14,7 @@
     <div class="header-content wrap">
       <a class="brand" href="#">🎓 Campus Hub</a>
 
-      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navContent"
-        aria-label="Toggle menu">
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navContent" aria-label="Toggle menu">
         <span class="hamburger-icon"></span>
       </button>
 
@@ -30,9 +27,9 @@
         </nav>
 
         <div class="header-controls">
-          <div class="search-container">
-            <label for="q" class="visually-hidden">Search events</label>
-            <input id="q" type="search" placeholder="Search your event..." autocomplete="off">
+          <div class="search-container desktop-search">
+            <label for="q-desktop" class="visually-hidden">Search events</label>
+            <input id="q-desktop" type="search" placeholder="Search your event..." autocomplete="off">
           </div>
           <button id="darkToggle" class="dark-toggle" aria-pressed="false" aria-label="Toggle dark mode">
             🌓
@@ -43,6 +40,11 @@
   </header>
 
   <main id="mainContent" class="container wrap">
+    <div class="search-container mobile-search">
+      <label for="q-mobile" class="visually-hidden">Search events</label>
+      <input id="q-mobile" type="search" placeholder="Search your event..." autocomplete="off">
+    </div>
+    
     <section id="events" aria-labelledby="events-title">
       <div class="section-head">
         <h2 id="events-title">Upcoming Events</h2>
@@ -53,8 +55,7 @@
 
     <section id="about" aria-labelledby="about-title">
       <h2 id="about-title">About</h2>
-      <p><strong>Campus Hub</strong> is your one-stop portal for student activities. Quickly search, filter, and explore
-        events with a clean and accessible interface. Built for all devices — from phones to laptops.</p>
+      <p><strong>Campus Hub</strong> is your one-stop portal for student activities. Quickly search, filter, and explore events with a clean and accessible interface. Built for all devices — from phones to laptops.</p>
     </section>
   </main>
 
@@ -62,5 +63,4 @@
     <small>© 2025 Campus Hub Team — Built for Vibe Coding Final Round</small>
   </footer>
 </body>
-
 </html>
