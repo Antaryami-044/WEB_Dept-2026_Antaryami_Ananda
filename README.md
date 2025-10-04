@@ -27,12 +27,23 @@ A responsive and accessible single-page application designed to browse and filte
 
 ## 🚀 How to Run
 
-No special setup is required. Simply follow these steps:
+**Important:** Due to browser security policies (CORS), this project cannot be run by opening the `index.html` file directly from your file manager. It **must be served by a local web server** for the event data to load correctly.
 
-1.  Ensure all project files are in the same folder.
-2.  Open the `index.html` file in any modern web browser (like Chrome, Firefox, or Edge).
+Here are two easy ways to do this:
 
-The application will load the event data from `events.json` and be fully interactive.
+### Option 1: Using VS Code & Live Server (Recommended)
+
+1.  Make sure you have the [**Live Server**](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) extension installed in VS Code.
+2.  In the VS Code file explorer, right-click on `index.html`.
+3.  Select **"Open with Live Server"**. This will automatically open the project correctly in your browser.
+
+### Option 2: Using Python
+
+If you have Python installed, you can use its built-in web server.
+
+1.  Open your terminal or command prompt and navigate to the project folder.
+2.  Run this command: `python -m http.server`
+3.  Open your web browser and go to the address `http://localhost:8000`.
 
 ## 🛠️ Built With
 
