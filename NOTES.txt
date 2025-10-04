@@ -31,7 +31,7 @@ The AI modified the `style.css` file to adjust the Flexbox layout of the header 
 ### Prompt 3: UI Polishing and Final Touches
 
 **User Request:**
-"when i hover on the navlink the underline not shon and shown box will shown as the background of navlink, and make silightly bigger search bar for my project and all things are good and thank you for my help."
+"when i hover on the navlink the underline not shown and shown box will shown as the background of navlink, and make silightly bigger search bar for my project and all things are good and thank you for my help."
 
 **AI Action:**
 The AI performed a final update on the `style.css` file to:
