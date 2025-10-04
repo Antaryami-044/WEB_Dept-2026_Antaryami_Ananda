@@ -1,72 +1,73 @@
+
 [
   {
     "id": 1,
     "title": "AI Study Jam",
     "club": "Coding Club",
     "date": "2025-10-10",
-    "desc": "Intro to ML notebooks"
+    "desc": "Intro to ML notebooks and datasets."
   },
   {
     "id": 2,
-    "title": "Robotics Lab Visit",
-    "club": "Robotics",
-    "date": "2025-10-14",
-    "desc": "Bots in action"
+    "title": "Web Accessibility Walkthrough",
+    "club": "Web Club",
+    "date": "2025-10-12",
+    "desc": "ARIA basics and keyboard testing."
   },
   {
     "id": 3,
-    "title": "Hackathon 2025",
-    "club": "Tech Club",
-    "date": "2025-11-01",
-    "desc": "24hr coding marathon"
+    "title": "Robotics Lab Visit",
+    "club": "Robotics",
+    "date": "2025-10-14",
+    "desc": "See the bots and demos in action."
   },
   {
     "id": 4,
-    "title": "Photography Walk",
-    "club": "Art Club",
-    "date": "2025-10-20",
-    "desc": "Capture the campus vibes"
+    "title": "Design for Developers",
+    "club": "UI/UX",
+    "date": "2025-10-16",
+    "desc": "Layout, spacing, and contrast."
   },
   {
     "id": 5,
-    "title": "Debate Competition",
-    "club": "Literary Club",
-    "date": "2025-10-22",
-    "desc": "Battle of words"
+    "title": "Hack Night: APIs",
+    "club": "Coding Club",
+    "date": "2025-10-18",
+    "desc": "Build small apps using public APIs."
   },
   {
     "id": 6,
-    "title": "Music Night",
-    "club": "Cultural Club",
-    "date": "2025-10-25",
-    "desc": "Live band and performances"
+    "title": "Portfolio Reviews",
+    "club": "Career Club",
+    "date": "2025-10-20",
+    "desc": "Get feedback on portfolios and resumes."
   },
   {
     "id": 7,
-    "title": "Entrepreneurship Talk",
-    "club": "Startup Club",
-    "date": "2025-10-28",
-    "desc": "Founders sharing stories"
+    "title": "Cloud 101 Workshop",
+    "club": "Cloud Club",
+    "date": "2025-10-22",
+    "desc": "Intro to deploying apps to the cloud."
   },
   {
     "id": 8,
-    "title": "Yoga Morning",
-    "club": "Wellness Club",
-    "date": "2025-11-02",
-    "desc": "Sunrise yoga session"
+    "title": "Game Jam Kickoff",
+    "club": "Games Club",
+    "date": "2025-10-24",
+    "desc": "Form teams and ship a small game in 48 hours."
   },
   {
     "id": 9,
-    "title": "Cyber Security Workshop",
-    "club": "Cyber Club",
-    "date": "2025-11-05",
-    "desc": "Hands-on with ethical hacking"
+    "title": "DataViz Night",
+    "club": "Analytics Club",
+    "date": "2025-10-26",
+    "desc": "Create charts and tell stories with data."
   },
   {
     "id": 10,
-    "title": "Sports Fest",
-    "club": "Sports Club",
-    "date": "2025-11-08",
-    "desc": "Inter-college games"
+    "title": "Open Source Contributor Hour",
+    "club": "Open Source",
+    "date": "2025-10-28",
+    "desc": "Start contributing to beginner-friendly repos."
   }
 ]
