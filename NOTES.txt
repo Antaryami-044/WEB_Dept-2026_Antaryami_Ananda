@@ -1,0 +1,39 @@
+AI Assistance Disclosure
+Project: Campus Hub
+
+This document outlines the prompts provided to an AI assistant (Google Gemini) to generate and refine the code for this project submission. The development process was iterative, with each prompt building upon the previous output.
+
+---
+
+### Prompt 1: Initial Project Scaffolding and Core Functionality
+
+**User Request:**
+"i told you to make a proper hamberger dropdown for my project which looks good, and all navlink are present in rigth side of logo with some margin, and dark and light theerem is presnt in the navabr of right side. nowi share my idea with a diagram ,as per that you can make me for a single page application website for my project which will be evaluate in vibe coding round, give me fully functionality code for each file, with corrected code."
+
+**AI Action:**
+Based on a hand-drawn wireframe and the above request, the AI generated the complete initial project, including:
+- The full HTML structure for the single-page application.
+- A complete CSS file with a mobile-first, responsive design, a hamburger menu, and dark/light theme variables.
+- A complete JavaScript file with logic for fetching events from `events.json`, rendering them, handling the theme toggle, and managing the hamburger menu functionality.
+
+---
+
+### Prompt 2: Desktop Header Layout Refinement
+
+**User Request:**
+"i want event and about navlink shown in right side of logo with some space, and looking good ui, now all things are good, but what change i need tell you at first."
+
+**AI Action:**
+The AI modified the `style.css` file to adjust the Flexbox layout of the header for desktop views. This change positioned the main navigation links next to the logo, while pushing the search bar and theme toggle to the far right, creating a more balanced and professional header layout as requested.
+
+---
+
+### Prompt 3: UI Polishing and Final Touches
+
+**User Request:**
+"when i hover on the navlink the underline not shon and shown box will shown as the background of navlink, and make silightly bigger search bar for my project and all things are good and thank you for my help."
+
+**AI Action:**
+The AI performed a final update on the `style.css` file to:
+1.  Change the hover and focus effect on the navigation links from a simple underline to a highlighted background box.
+2.  Increase the padding and minimum width of the search bar to make it larger and more prominent.

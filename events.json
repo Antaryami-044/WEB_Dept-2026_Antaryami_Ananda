@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "AI Study Jam",
+    "club": "Coding Club",
+    "date": "2025-10-10",
+    "desc": "Intro to ML notebooks"
+  },
+  {
+    "id": 2,
+    "title": "Robotics Lab Visit",
+    "club": "Robotics",
+    "date": "2025-10-14",
+    "desc": "Bots in action"
+  },
+  {
+    "id": 3,
+    "title": "Hackathon 2025",
+    "club": "Tech Club",
+    "date": "2025-11-01",
+    "desc": "24hr coding marathon"
+  },
+  {
+    "id": 4,
+    "title": "Photography Walk",
+    "club": "Art Club",
+    "date": "2025-10-20",
+    "desc": "Capture the campus vibes"
+  },
+  {
+    "id": 5,
+    "title": "Debate Competition",
+    "club": "Literary Club",
+    "date": "2025-10-22",
+    "desc": "Battle of words"
+  },
+  {
+    "id": 6,
+    "title": "Music Night",
+    "club": "Cultural Club",
+    "date": "2025-10-25",
+    "desc": "Live band and performances"
+  },
+  {
+    "id": 7,
+    "title": "Entrepreneurship Talk",
+    "club": "Startup Club",
+    "date": "2025-10-28",
+    "desc": "Founders sharing stories"
+  },
+  {
+    "id": 8,
+    "title": "Yoga Morning",
+    "club": "Wellness Club",
+    "date": "2025-11-02",
+    "desc": "Sunrise yoga session"
+  },
+  {
+    "id": 9,
+    "title": "Cyber Security Workshop",
+    "club": "Cyber Club",
+    "date": "2025-11-05",
+    "desc": "Hands-on with ethical hacking"
+  },
+  {
+    "id": 10,
+    "title": "Sports Fest",
+    "club": "Sports Club",
+    "date": "2025-11-08",
+    "desc": "Inter-college games"
+  }
+]

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Campus Hub — Events</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-content wrap">
+      <a class="brand" href="#">🎓 Campus Hub</a>
+
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navContent"
+        aria-label="Toggle menu">
+        <span class="hamburger-icon"></span>
+      </button>
+
+      <div id="navContent" class="nav-content">
+        <nav class="site-nav">
+          <ul class="nav-list">
+            <li><a href="#events">Events</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <div class="search-container">
+            <label for="q" class="visually-hidden">Search events</label>
+            <input id="q" type="search" placeholder="Search your event..." autocomplete="off">
+          </div>
+          <button id="darkToggle" class="dark-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+            🌓
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent" class="container wrap">
+    <section id="events" aria-labelledby="events-title">
+      <div class="section-head">
+        <h2 id="events-title">Upcoming Events</h2>
+        <p id="stats" class="stats" role="status" aria-live="polite">Loading events…</p>
+      </div>
+      <ul id="eventList" class="card-list"></ul>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p><strong>Campus Hub</strong> is your one-stop portal for student activities. Quickly search, filter, and explore
+        events with a clean and accessible interface. Built for all devices — from phones to laptops.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 Campus Hub Team — Built for Vibe Coding Final Round</small>
+  </footer>
+</body>
+
+</html>
